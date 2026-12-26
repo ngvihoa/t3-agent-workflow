@@ -5,7 +5,7 @@ description: Review a candidate along separate repository-standards and approved
 
 # Review standards and spec separately
 
-Read [policy](../t3-agent-workflow/references/policy.md) and [task records](../t3-agent-workflow/references/task-records.md). Resolve the intended comparison base and actual candidate revision. Reuse a task/PR's known base; ask only if ambiguous. Check a nonempty diff and read the relevant approved spec or small-task criteria.
+Read [policy](../t3-agent-workflow/references/policy.md) and [task records](../t3-agent-workflow/references/task-records.md). Resolve the intended comparison base and actual candidate revision. Reuse a task/PR's known base; ask only if ambiguous. Check a nonempty diff (including uncommitted and untracked files via `git diff --merge-base <base>` and `git ls-files --others --exclude-standard` for work-in-progress reviews, while pinning a committed revision for PR/ship evidence) and read the relevant approved spec or small-task criteria.
 
 **Standards:** inspect repository instructions, CODING_STANDARDS/CONTRIBUTING and applicable conventions. Cite the rule and exact changed location for violations. Separate heuristics/suggestions from documented breaches, and avoid duplicating failures already covered by tooling.
 

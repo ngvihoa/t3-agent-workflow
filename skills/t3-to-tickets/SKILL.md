@@ -7,7 +7,7 @@ description: Break an approved spec into independently verifiable tickets with b
 
 Read [policy](../t3-agent-workflow/references/policy.md) and [task records](../t3-agent-workflow/references/task-records.md). Confirm the exact spec version has user approval before decomposition.
 
-Draft tickets as small, independently verifiable end-to-end outcomes. For each, state title, what it delivers, real blockers, acceptance evidence and scope. Avoid a horizontal list of layers or gratuitous prefactoring. Where a genuinely wide mechanical refactor cannot land in slices, explain its expand/migrate/contract ordering and final integration check.
+Draft tickets as small, independently verifiable end-to-end outcomes. For each, state title, optional parent issue title and tracker reference (omit when there is no parent issue), what it delivers, real blockers, acceptance evidence and scope. Avoid a horizontal list of layers or gratuitous prefactoring. Where a genuinely wide mechanical refactor cannot land in slices, explain its expand/migrate/contract ordering and final integration check.
 
 Present the concrete dependency graph and ask whether the division and blocking edges fit. Wait for a separate ticket-plan approval. Record the plan's exact file hash and approval using `tasks.py document/approve --kind tickets`. Spec approval does not approve this plan.
 

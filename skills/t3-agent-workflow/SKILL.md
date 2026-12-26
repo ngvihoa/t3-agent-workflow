@@ -25,4 +25,4 @@ Load only the relevant companion SKILL.md, directly if no skill loader exists:
 | Explicitly ship | [Ship](../t3-ship/SKILL.md) |
 | Opt into or handle maintenance | [Babysit PR](../t3-babysit-pr/SKILL.md) |
 
-Keep the root agent available to the user. Delegate scoped work when authorized and useful, following runtime orchestration rules. Maintain source pointers and dated knowledge, not unrequested refactors. Report changes, validated revision, limitations, and actual next state.
+Keep the root agent available to the user: user dialogue and decisions stay in this session, while authorized, scoped work can be delegated following runtime orchestration rules. Maintain source pointers and dated knowledge, and read existing knowledge before briefing delegates. Lead reports with outcomes, decisions needed, validated revision, limitations, and actual next state. Only after hitting workflow friction, offer environment or convention fixes rather than applying unrequested refactors.
